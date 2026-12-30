@@ -4,10 +4,12 @@ I'm Natalia, from Monterrey. I study Applied Analytics at Columbia. I'm also a b
 
 The skyline is real data, by the way. Each dot is a New York building likely to have heating problems this winter.
 
+**[See my portfolio](https://natalia-ayala.vercel.app)**
+
 ### What I've made
 
 **Who gets cold first?**
-An interactive story about which New Yorkers lose their heat in winter, from 619,522 calls to 311. Team project in R, Python and JavaScript.
+An interactive story about which New Yorkers lose their heat in winter, from 619,522 calls to 311. Team project in R, Python and JavaScript. [See the story](https://natalia-ayala.vercel.app/heat.html)
 
 **Who gets the news?**
 61,399 articles about 25 big companies, next to their stock prices. Team project in Python, PostgreSQL and Flask. [Open the dashboard](https://market-news-dashboard-two.vercel.app)
