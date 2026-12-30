@@ -1,19 +1,21 @@
-Hi, I'm Natalia 👋
+<img src="hello.svg" width="100%" alt="Hello. A New York skyline made of 3,796 dots, with a red heart in the middle.">
 
-I work at the point where consumer insight meets hard numbers.
+I'm Natalia, from Monterrey. I study Applied Analytics at Columbia. I'm also a brand designer, so I like my data to look good.
 
-Two years in marketing across B2B SaaS and real estate taught me that most campaign data never actually changes anything. It gets reported, not used. My work is the opposite: build the dashboard, run the segmentation, then translate the result into something a stakeholder can act on Monday morning.
+The skyline is real data, by the way. Each dot is a New York building likely to have heating problems this winter.
 
-Starting M.S. Applied Analytics at Columbia University (Dean's Fellow) in Fall 2026, focused on marketing analytics and consumer behavior.
+### What I've made
 
-📊 Projects
+**Who gets cold first?**
+An interactive story about which New Yorkers lose their heat in winter, from 619,522 calls to 311. Team project in R, Python and JavaScript.
 
-No Jeans Club: Client Segmentation & Repeat Purchase Analysis Segmentation analysis of 55+ clients from a styling business I founded and ran. Which segments drive repeat purchases, what predicts a returning client, and where acquisition effort actually pays off. Python, pandas, matplotlib.
+**Who gets the news?**
+61,399 articles about 25 big companies, next to their stock prices. Team project in Python, PostgreSQL and Flask. [Open the dashboard](https://market-news-dashboard-two.vercel.app)
 
-🛠 Tools
+### What I use
 
-Python SQL Tableau Power BI Advanced Excel SPSS Google Analytics Google Ads
+R, Python and SQL for the data. Canva and Procreate for the pretty part. Learning D3 next.
 
-🌐 Elsewhere
+### Say hi
 
-LinkedIn · Creative Portfolio · natyayalaa@icloud.com
+natyayalaa@icloud.com
